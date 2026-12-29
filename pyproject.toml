@@ -1,0 +1,20 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "zml1"
+version = "0.1.0"
+description = "172-line pure Python 3.12+ stdlib ONNX-DAG runtime (0 MiB VRAM, zero runtime dependencies)"
+readme = "README.md"
+license = {text = "MIT"}
+requires-python = ">=3.12"
+dependencies = []
+authors = [{name = "Ilia Pikalov"}]
+keywords = ["onnx", "ml-inference", "zero-dependency", "stdlib", "python"]
+
+[project.optional-dependencies]
+export = ["numpy>=1.26", "onnx>=1.16", "onnxruntime>=1.18"]
+
+[tool.setuptools]
+py-modules = ["zml1", "export_onnx"]
