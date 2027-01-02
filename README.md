@@ -1,3 +1,6 @@
+> **Canonical Source of Truth:** `zml1` is also bundled in **[`BlackBadHope/integrity-harness`](https://github.com/BlackBadHope/integrity-harness)** (pure Python stdlib, `dependencies = []`).  
+> This standalone repository is kept for users who only want the 172-line single-file runtime.
+
 # zml1
 
 **172 lines of pure Python 3.12+ stdlib** executing small static ONNX MLP/DAG graphs (`math.sumprod` + `math.erf`) with **zero runtime dependencies** — no `onnxruntime`, no `numpy`, no `torch`, and `0 MiB` VRAM.
